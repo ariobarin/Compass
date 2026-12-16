@@ -1,0 +1,79 @@
+{
+  "sources": {
+    "pstack": {
+      "repo": "https://github.com/cursor/plugins",
+      "commit": "517abfc0311ccf5c1270b638da08229cf3bf140b",
+      "root": "harness/pstack/claude-code",
+      "license": "LICENSE"
+    },
+    "mattpocock": {
+      "repo": "https://github.com/mattpocock/skills",
+      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "root": ".",
+      "license": "LICENSE"
+    }
+  },
+  "skills": {
+    "mattpocock": {
+      "handoff": "skills/productivity/handoff",
+      "improve-codebase-architecture": "skills/engineering/improve-codebase-architecture",
+      "prototype": "skills/engineering/prototype",
+      "retro": "skills/engineering/retro",
+      "teach": "skills/productivity/teach",
+      "wait-what": "skills/productivity/wait-what",
+      "wizard": "skills/engineering/wizard",
+      "writing-for-agents": "skills/productivity/writing-for-agents"
+    },
+    "pstack": {
+      "automate-me": "skills/automate-me",
+      "blast-radius": "skills/blast-radius",
+      "correct": "skills/correct",
+      "create-verification-skill": "skills/create-verification-skill",
+      "figure-it-out": "skills/figure-it-out",
+      "in-your-own-words": "skills/in-your-own-words",
+      "ketchup": "skills/ketchup",
+      "no-prose": "skills/no-prose",
+      "poteto-mode": "skills/poteto-mode",
+      "recall": "skills/recall",
+      "reflect": "skills/reflect",
+      "sharpen": "skills/sharpen",
+      "show-me-your-work": "skills/show-me-your-work",
+      "statechart": "skills/statechart",
+      "unslop": "skills/unslop"
+    }
+  },
+  "helpers": {
+    "mattpocock": {
+      "codebase-design": "skills/engineering/codebase-design",
+      "domain-modeling": "skills/engineering/domain-modeling"
+    },
+    "pstack": {
+      "architect": "skills/architect",
+      "arena": "skills/arena",
+      "benchmark-checklist": "skills/benchmark-checklist",
+      "bro": "skills/bro",
+      "how": "skills/how",
+      "interrogate": "skills/interrogate",
+      "maintain-verification-skill": "skills/maintain-verification-skill",
+      "no-comments": "skills/no-comments",
+      "principle-*": "skills/principle-*",
+      "swarm": "skills/swarm",
+      "tdd": "skills/tdd",
+      "technical-writing": "skills/technical-writing",
+      "typescript-best-practices": "skills/typescript-best-practices",
+      "why": "skills/why"
+    }
+  },
+  "files": {
+    "pstack": {
+      "agents/comment-sicko.md": "agents/comment-sicko.md",
+      "agents/poteto-agent.md": "agents/poteto-agent.md",
+      "docs/harness/claude-code.md": "docs/harness/claude-code.md"
+    }
+  },
+  "own": {
+    "grilling": "merged from skills/productivity/grilling, grill-me and engineering/grill-with-docs in mattpocock",
+    "learning-goals": "written for Compass"
+  },
+  "skip": ["agents/openai.yaml", "statechart/scripts/test"]
+}

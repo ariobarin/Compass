@@ -37,7 +37,6 @@ engineering sources are the durable layer.
 
 Model-specific guidance:
 
-- [OpenAI GPT-5.6 prompting guidance](https://developers.openai.com/api/docs/guides/prompt-guidance-gpt-5p6): outcome-first prompts, prompt pruning, and preservation of context and true constraints.
 - [Anthropic Claude Opus 5 prompting guidance](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5): written deliverable length, task scope, and removal of legacy verification scaffolding.
 
 Durable engineering sources:
