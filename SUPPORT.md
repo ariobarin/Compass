@@ -1,16 +1,8 @@
 # Support
 
-Compass is a personal portable Codex setup shared as a reference. It is
-not a general Codex support channel and it is not meant to be installed blindly
-on every machine.
+Compass is a personal skill setup shared as a reference. Open an issue for a
+problem with its scripts, docs or patches, and include the command you ran and
+what you expected.
 
-Open an issue when the question is about this repository's files, scripts,
-manifests, docs, or portability boundaries. Include the command you ran, the
-relevant file paths, and the behavior you expected.
-
-Use `SECURITY.md` for secrets, credentials, private machine state, or unsafe
-install behavior.
-
-For questions about adapting the setup, describe the change you want and why it
-belongs in Compass instead of a local Codex home, target project repo, or plugin
-cache.
+For a vendored skill, ask in the project it came from. Use `SECURITY.md` for
+secrets or anything private.

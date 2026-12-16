@@ -1,35 +1,13 @@
 # Security Policy
 
-Compass contains reviewed source for a portable Codex setup. It should never
-contain auth tokens, session data, logs, browser state, generated plugin caches,
-SQLite state, or private machine-only runtime files.
+Compass holds agent skills and the scripts that rebuild them. It should never
+contain credentials, session data, logs or private files.
 
-## Reporting
+Please do not open a public issue for secrets or private data. Use GitHub
+private vulnerability reporting, or contact the maintainer through their GitHub
+profile. Include the affected file and what it exposes, without repeating the
+secret.
 
-Please do not open a public issue for secrets, credentials, private machine
-state, or install behavior that could expose local data.
-
-Use GitHub private vulnerability reporting if it is enabled. If it is not
-available, contact the maintainer privately through the channels listed on their
-GitHub profile before posting details publicly.
-
-Useful reports include the affected file or script, the expected boundary, the
-observed leak or unsafe behavior, and any command output needed to reproduce the
-issue without exposing new secrets.
-
-## Scope
-
-In scope:
-
-- tracked files in this repository;
-- install and verification scripts;
-- portable config fragments and manifests;
-- guidance that could cause Codex to copy local-only state into git;
-- guidance that could grant stronger authority than the docs explain.
-
-Out of scope:
-
-- private forks or local edits that are not proposed back to this repo;
-- generated files already excluded by the repo allowlist and denylist;
-- issues in the Codex product or third-party services independent of this
-  repository.
+In scope: tracked files, the scripts, and any skill text that could make an agent
+leak data or take an action the user did not ask for. Problems that also exist
+in a vendored skill's own project should be reported there too.

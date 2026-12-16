@@ -1,0 +1,11 @@
+{
+  "name": "compass",
+  "owner": { "name": "Ario Barin Ostovary" },
+  "plugins": [
+    {
+      "name": "compass",
+      "source": "./",
+      "description": "Ario's Claude skills, picked by hand and kept with their sources."
+    }
+  ]
+}

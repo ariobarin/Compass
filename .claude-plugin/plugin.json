@@ -1,0 +1,8 @@
+{
+  "name": "compass",
+  "version": "1.0.0",
+  "description": "Ario's Claude skills, picked by hand and kept with their sources.",
+  "author": { "name": "Ario Barin Ostovary", "url": "https://github.com/ariobarin" },
+  "repository": "https://github.com/ariobarin/Compass",
+  "license": "MIT"
+}

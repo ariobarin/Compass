@@ -11,33 +11,19 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os:
-          - windows-2025
-          - ubuntu-latest
-
+        os: [windows-2025, ubuntu-latest]
     runs-on: ${{ matrix.os }}
-
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
-          fetch-depth: 0
-
-      - name: Run portable tests
-        shell: pwsh
-        run: ./scripts/test-all.ps1
-
-      - name: Check diff formatting
-        shell: pwsh
-        run: git diff --check HEAD^
-
-  windows-powershell:
-    runs-on: windows-2025
-
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          fetch-depth: 0
-
-      - name: Run portable tests
-        shell: powershell
-        run: ./scripts/test-all.ps1
+          node-version: 24
+      - run: node scripts/check.mjs
+      - name: Rebuild from the pinned sources
+        run: |
+          node scripts/sync.mjs
+          git add -A
+          git diff --cached --exit-code --stat
