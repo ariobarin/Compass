@@ -7,8 +7,15 @@ on:
       - main
 
 jobs:
-  check:
-    runs-on: ubuntu-latest
+  portable:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
