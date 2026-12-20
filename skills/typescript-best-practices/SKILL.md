@@ -6,7 +6,7 @@ disable-model-invocation: true
 user-invocable: false
 disable-slash-command: true
 metadata:
-  source: https://github.com/cursor/plugins/blob/517abfc0311ccf5c1270b638da08229cf3bf140b/harness/pstack/claude-code/skills/typescript-best-practices/SKILL.md
+  source: https://github.com/cursor/plugins/blob/6e5454d3122958dd6a90e7299668a37cf2440ec3/harness/pstack/claude-code/skills/typescript-best-practices/SKILL.md
 ---
 
 # TypeScript best practices

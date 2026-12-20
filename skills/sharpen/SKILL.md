@@ -3,7 +3,7 @@ name: sharpen
 description: "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
 disable-model-invocation: true
 metadata:
-  source: https://github.com/cursor/plugins/blob/517abfc0311ccf5c1270b638da08229cf3bf140b/harness/pstack/claude-code/skills/sharpen/SKILL.md
+  source: https://github.com/cursor/plugins/blob/6e5454d3122958dd6a90e7299668a37cf2440ec3/harness/pstack/claude-code/skills/sharpen/SKILL.md
 ---
 
 I want a deeper version of this task, not a bigger one. Before rewriting it, do four things:
