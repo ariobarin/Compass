@@ -69,15 +69,22 @@ index cde89a2..9db13aa 100644
 -- **Want to explore alternative interfaces for the deepened module?** Call the Skill tool with "codebase-design" and use its design-it-twice parallel sub-agent pattern.
 +- **Want to explore alternative interfaces for the deepened module?** Use the design-it-twice parallel sub-agent pattern in [DESIGN-IT-TWICE.md](../codebase-design/DESIGN-IT-TWICE.md).
 diff --git a/skills/poteto-mode/SKILL.md b/skills/poteto-mode/SKILL.md
-index 6457563..3e1d708 100644
+index 6457563..1c47b49 100644
 --- a/skills/poteto-mode/SKILL.md
 +++ b/skills/poteto-mode/SKILL.md
-@@ -25,8 +25,8 @@ The remaining triggers live only here:
+@@ -20,13 +20,13 @@ The Principles section below grounds every trigger. In your reply, name each pri
+ 
+ The remaining triggers live only here:
+ 
+-- First message → restate the user's goal and the smallest change that meets it, then proceed. Open each subagent brief, PR `## Why`, and final report with the goal.
++- First message → restate the user's goal and the smallest change that meets it, then proceed. Open each subagent brief and final report with the goal.
+ - Starting any agent, whether a Task subagent or a Project worker → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. The operator's rules live in skills that only load from a slash command, so they reach another agent no other way. Keep the rest of the kickoff to the goal and the task, plus this file's absolute path for a `poteto-agent`.
  - A fork you could settle by running something → prototype it per `playbooks/prototype.md` instead of asking.
  - Code → name the data shape first. Across a function boundary → **architect**. Fan-out → **swarm**. Bakeoff → **arena**. Contested design → **interrogate**.
- - Prose, your reply included → **unslop**. Docs, PR descriptions, commit messages → **technical-writing**.
+-- Prose, your reply included → **unslop**. Docs, PR descriptions, commit messages → **technical-writing**.
 -- Before commit → `/deslop` from the `cursor-team-kit` plugin. Before review → **no-comments**.
 -- Shipping UI / IDE / CLI → `control-ui` or `control-cli` from `cursor-team-kit`.
++- Prose, your reply included → **unslop**. Docs, commit messages → **technical-writing**. PR titles and descriptions → **file-pr**.
 +- Before review → **no-comments**.
 +- Shipping UI → drive the real page with the session's browser tools. Shipping a CLI → run it.
  - A number you measured → **benchmark-checklist**.
@@ -114,18 +121,32 @@ index 6457563..3e1d708 100644
  You own every subagent's work. Review the diff and write your own summary. A second opinion is the same prompt on another vendor's model.
  
 diff --git a/skills/poteto-mode/playbooks/opening-a-pr.md b/skills/poteto-mode/playbooks/opening-a-pr.md
-index e7367ed..2202a6e 100644
+index e7367ed..ff9db5c 100644
 --- a/skills/poteto-mode/playbooks/opening-a-pr.md
 +++ b/skills/poteto-mode/playbooks/opening-a-pr.md
-@@ -2,7 +2,7 @@
+@@ -2,8 +2,8 @@
  
  Invoked at the end of every other playbook.
  
 -Work from a git worktree off trunk, and keep unrelated work out of it. Rebase into small, landable commits. Run `/deslop` from `cursor-team-kit` over the diff before commit.
 +Work from a git worktree off trunk, and keep unrelated work out of it. Rebase into small, landable commits.
  
- Title: `type(scope): subject`, naming a real symbol when one carries the change. Body: a one-minute briefing under 40 lines with these `##` headings in order, dropping empty ones: `## Why`, `## What changed`, `## Scope`, `## Tradeoffs` (only rejected alternatives a reviewer would otherwise ask about), `## Blast Radius`, `## Verification`.
+-Title: `type(scope): subject`, naming a real symbol when one carries the change. Body: a one-minute briefing under 40 lines with these `##` headings in order, dropping empty ones: `## Why`, `## What changed`, `## Scope`, `## Tradeoffs` (only rejected alternatives a reviewer would otherwise ask about), `## Blast Radius`, `## Verification`.
++Write the title and description with [file-pr](../../file-pr/SKILL.md).
  
+ Stack follow-ups by base branch. Open PRs ready, through the run's PR tool with `draft: false`. Without one, use `gh pr create` without `--draft`, or `origin pr create --status open` when Origin's CLI resolves the repository. Opening a PR does not start a babysit.
+diff --git a/skills/poteto-mode/worker.md b/skills/poteto-mode/worker.md
+index 213fd63..a12f04c 100644
+--- a/skills/poteto-mode/worker.md
++++ b/skills/poteto-mode/worker.md
+@@ -6,6 +6,5 @@ You are working for the operator. The operator is the person this whole run work
+ - Hold or block only for a failing run at this head or a bug a user would hit. Report a problem the base already has in one line.
+ - Never call a tool that shows a person a question. Make any choice you can undo, then say what you chose and why. Stop only for a deploy, deleted data, a force-push to a shared branch, or a message to someone outside the run.
+ - Open every PR ready for review, never as a draft.
+-- PR title: `type(scope): subject`.
+-- PR body: 40 lines at most, with these `##` headings in this order, empty ones dropped: `Why`, `What changed`, `Scope`, `Tradeoffs`, `Blast Radius`, `Verification`.
++- Write every PR title and description with [file-pr](../file-pr/SKILL.md).
+ - Put evidence logs, run histories and long tables in a file or a PR comment, and link to them from the body.
 diff --git a/skills/retro/SKILL.md b/skills/retro/SKILL.md
 index 2a3133a..ac96449 100644
 --- a/skills/retro/SKILL.md

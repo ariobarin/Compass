@@ -11,6 +11,12 @@
       "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
       "root": ".",
       "license": "LICENSE"
+    },
+    "tstack": {
+      "repo": "https://github.com/t3dotgg/tstack",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
+      "root": ".",
+      "license": "LICENSE"
     }
   },
   "skills": {
@@ -40,6 +46,9 @@
       "show-me-your-work": "skills/show-me-your-work",
       "statechart": "skills/statechart",
       "unslop": "skills/unslop"
+    },
+    "tstack": {
+      "file-pr": "skills/file-pr"
     }
   },
   "helpers": {

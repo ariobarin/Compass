@@ -2,8 +2,9 @@
 
 My skills for Claude and Gemini, picked by hand. Most come from
 [Matt Pocock's skills](https://github.com/mattpocock/skills) and Lauren Tan's
-[pstack](https://github.com/cursor/plugins/tree/main/pstack). Every skill links
-to the exact version it came from.
+[pstack](https://github.com/cursor/plugins/tree/main/pstack), and one from Theo
+Browne's [tstack](https://github.com/t3dotgg/tstack). Every skill links to the
+exact version it came from.
 
 ## Install
 
@@ -20,7 +21,7 @@ agy plugin install https://github.com/ariobarin/Compass
 ```
 
 In Claude, type a skill as `/compass:<name>`. In Antigravity, type `/<name>`. The
-four marked **auto** can also start on their own when they fit. The rest run only
+five marked **auto** can also start on their own when they fit. The rest run only
 when typed.
 
 ## Skills
@@ -51,6 +52,7 @@ when typed.
 | `show-me-your-work` | keep a log of decisions and evidence | pstack |
 | `statechart` | find the shortest path to a failure in a state model | pstack |
 | `unslop` | remove AI-sounding writing | pstack |
+| `file-pr` **auto** | get PRs that lead with the problem and name the model | Theo Browne |
 | `learning-goals` | learn a course by proving one goal at a time | written here |
 
 The other folders in `skills/` are helpers that these skills read when they need

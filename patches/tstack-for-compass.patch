@@ -1,0 +1,44 @@
+diff --git a/skills/file-pr/SKILL.md b/skills/file-pr/SKILL.md
+index a9ce365..fbdd62c 100644
+--- a/skills/file-pr/SKILL.md
++++ b/skills/file-pr/SKILL.md
+@@ -2,3 +2,3 @@
+ name: file-pr
+-description: File a concise pull request. Use when the user asks to file, open, or create a PR.
++description: File a concise pull request. Use whenever you open a PR or write its title or description.
+ metadata:
+@@ -39,13 +39,16 @@ Include a brief Verification section stating how you proved the change (repro
+ command output, temporary test run before cleanup, scenario run, or
+-before/after captures). When no permanent test cleared the repo's bar, write
++before/after captures). Show before and after pictures when the change is
++visible. When no permanent test cleared the repo's bar, write
+ `Tests kept: none` and show the proof instead.
+ 
+-End the description with the model name and harness that made the changes, for
+-example `Created with <model> in <harness>.` Include subagent models that wrote
+-part of the change. Use the human-readable model name reported by the harness,
+-runtime info, or model catalog rather than a raw slug. Treat models reported by
+-the harness as public by default; do not omit or replace a known model name
+-because it is newer than your training cutoff or unfamiliar. Use the harness
+-name alone only when the harness does not expose a model identity, and never
+-substitute another model's name.
++End the description with the model, thinking level, and harness that made the
++changes: `Created with <model> (<level> thinking) in <harness>.` In Claude Code,
++`echo $CLAUDE_EFFORT` prints the level. Leave the level out when the harness
++does not report it. Include subagent models that wrote part of the change. Use
++the human-readable model name reported by the harness, runtime info, or model
++catalog rather than a raw slug. Treat models reported by the harness as public
++by default; do not omit or replace a known model name because it is newer than
++your training cutoff or unfamiliar. Use the harness name alone only when the
++harness does not expose a model identity, and never substitute another model's
++name.
+ 
+@@ -57,5 +60,5 @@ because the GraphQL rate limit is used up, open it through REST with
+ `gh api repos/<owner>/<repo>/pulls -f title=... -f head=... -f base=... -F body=@<file>`. If the user also asked
+-to babysit it, continue with the `babysit-pr` skill.
++to babysit it, continue with the [Babysit](../poteto-mode/playbooks/babysit.md)
++playbook.
+ 
+-Do not post a follow-up PR comment unless it serves the user's request. When a
+-comment is needed, use the `leaving-pr-comments` skill.
++Do not post a follow-up PR comment unless it serves the user's request.
